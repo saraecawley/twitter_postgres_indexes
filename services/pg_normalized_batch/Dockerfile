@@ -1,5 +1,5 @@
-FROM postgis/postgis
-
+FROM postgis/postgis:13-3.5
+RUN rm -f /etc/apt/sources.list.d/pgdg.list && sed -i 's|deb.debian.org|archive.debian.org|g' /etc/apt/sources.list
 RUN apt-get update && apt-get install -y \
     less \
     make \
